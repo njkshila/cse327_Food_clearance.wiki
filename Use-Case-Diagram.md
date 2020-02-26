@@ -1,1 +1,1 @@
-![UseCaseDiagram](https://github.com/njkshila/cse327_Food_clearance/blob/master/Document/UseCaseDiagram1.jpg)
+Document/finalusecase.jpg
