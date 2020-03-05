@@ -1,0 +1,1 @@
+Date/Location: 01-01-2020, NSU canteen Attendees: Nusrat Jahan, Shawon das, Smita Roy Jyoti Start Time: [10:40 am] End Time: [11:20 am]
