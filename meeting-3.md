@@ -1,1 +1,13 @@
-Date/Location: 01-01-2020, NSU canteen Attendees: Nusrat Jahan, Shawon das, Smita Roy Jyoti Start Time: [10:40 am] End Time: [11:20 am]
+Date/Location: 29-02-2020, NSU canteen
+Attendees:  Nusrat Jahan, Shawon das, Tawhid Ahmed Chetan, Smita Roy Jyoti
+Start Time: [9:40 am]
+End Time: [11:20 am]
+
+Decions:
+1.we have to do our Er-Diagram and Database Schema.
+2.Next we will upload it in Github.
+
+Actions:
+
+1.Each action has Target Date, Personal(s), action outcome.
+2. Members should have progression to their allocated work on the project.
