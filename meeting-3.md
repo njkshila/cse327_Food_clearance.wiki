@@ -11,6 +11,6 @@ Decions:
 
 Actions:
 
- 1.Each action has Target Date, Personal(s), action outcome.
+1.Each action has Target Date, Personal(s), action outcome.
 
- 2. Members should have progression to their allocated work on the project.
+2.Members should have progression to their allocated work on the project.
