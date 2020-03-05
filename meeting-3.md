@@ -7,10 +7,10 @@ Decions:
 
 1.we have to do our Er-Diagram and Database Schema.
 
-2.Next we will upload it in Github.
+2.Next we have to upload it in Github.
 
 Actions:
 
-1.Each action has Target Date, Personal(s), action outcome.
+ 1.Each action has Target Date, Personal(s), action outcome.
 
-2. Members should have progression to their allocated work on the project.
+ 2. Members should have progression to their allocated work on the project.
