@@ -1,0 +1,1 @@
+![ER Diagram](https://github.com/njkshila/cse327_Food_clearance/blob/master/er%20n.png)
