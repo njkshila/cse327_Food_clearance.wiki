@@ -1,1 +1,1 @@
-![erdiagram1](Document/Er Diagrsm.png)
+![erdiagam1](https://github.com/njkshila/cse327_Food_clearance/blob/7a4583acd37554a276ed7ed2e4f583b5e3cb9ced/Document/Er%20Diagrsm.png)
