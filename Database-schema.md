@@ -1,1 +1,1 @@
-[database schema](https://github.com/njkshila/cse327_Food_clearance/raw/master/dbschema - 1.pptx)
+[database schema](https://github.com/njkshila/cse327_Food_clearance/raw/master/dbschema- 1.pptx)
