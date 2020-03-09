@@ -1,1 +1,1 @@
-![Homepage](https://github.com/njkshila/cse327_Food_clearance/issues/2#issue-577673591)
+![](https://user-images.githubusercontent.com/45931186/76186116-84bebe00-61fb-11ea-99d5-1e2ceb574e08.jpg)
