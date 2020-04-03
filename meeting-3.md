@@ -6,8 +6,9 @@ End Time: [11:20 am]
 Decions:
 
 1.we have to do our Er-Diagram and Database Schema.
-
-2.Next we have to upload it in Github.
+2.we have to resolve our documentation tools and soading standard.
+3.We have to write user  interface 
+4.Next we have to upload it in Github and wiki
 
 Actions:
 
