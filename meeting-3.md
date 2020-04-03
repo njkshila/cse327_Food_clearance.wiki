@@ -1,17 +1,17 @@
-Date/Location: 29-02-2020, NSU canteen
-Attendees:  Nusrat Jahan, Shawon das, Tawhid Ahmed Chetan, Smita Roy Jyoti
+**Date/Location:** 29-02-2020, NSU canteen.
+**Attendees:**  Nusrat Jahan, Shawon das, Tawhid Ahmed Chetan, Smita Roy Jyoti
 Start Time: [9:40 am]
 End Time: [11:20 am]
 
 **Decions:**
 
-*we have to do our Er-Diagram and Database Schema.
+1.we have to do our Er-Diagram and Database Schema.
 
-*we have to resolve our documentation tools and soading standard.
+2.we have to resolve our documentation tools and soading standard.
 
-*We have to write user  interface.
+3.We have to write user  interface.
  
-*Next we have to upload it in Github and wiki.
+4.Next we have to upload it in Github and wiki.
 
 **Actions:**
 
