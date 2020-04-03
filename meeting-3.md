@@ -1,5 +1,7 @@
 **Date/Location:** 29-02-2020, NSU canteen.
-**Attendees:**  Nusrat Jahan, Shawon das, Tawhid Ahmed Chetan, Smita Roy Jyoti
+
+**Attendees:**  Nusrat Jahan, Shawon das, Tawhid Ahmed Chetan, Smita Roy Jyoti.
+
 Start Time: [9:40 am]
 End Time: [11:20 am]
 
